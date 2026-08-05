@@ -1,0 +1,32 @@
+# Generated from editorconfig.toml by scripts/render.sh
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+charset = utf-8
+
+[*.py]
+indent_size = 4
+
+[*.go]
+indent_style = tab
+indent_size = 1
+
+[*.rs]
+indent_size = 4
+
+[Makefile]
+indent_style = tab
+indent_size = 1
+trim_trailing_whitespace = false
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.log]
+trim_trailing_whitespace = false
+insert_final_newline = false
