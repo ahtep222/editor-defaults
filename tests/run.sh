@@ -42,4 +42,12 @@ else
   fail=1
 fi
 
+second=$(bash scripts/render.sh editorconfig.toml)
+if [ "$rendered" = "$second" ]; then
+  printf 'ok   render is deterministic\n'
+else
+  printf 'fail render is deterministic\n'
+  fail=1
+fi
+
 exit "$fail"
